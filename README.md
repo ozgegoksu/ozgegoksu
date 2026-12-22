@@ -1,25 +1,33 @@
-<h1 align="center">Hi 👋, I'm Özge</h1>
-<h3 align="center">Computer Engineer | Passionate Software Developer from Türkiye</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/scene-night.svg" />
+  <img src="./assets/scene-day.svg" width="100%" alt="Pixel art Özge with a laptop and a coffee on a terrace in Manisa, Türkiye" />
+</picture>
 
-<!-- Cute Dev GIF -->
-<p align="center">
-  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjJkdDZqNmljamExM201emVibTg2cWs5bHk0NThuanlldW80ZHBqdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPnAiaMCws8nOsE/giphy.gif" width="300" />
+Hi, I'm Özge 👋 I'm a computer engineer from Manisa, Türkiye, and I build web and mobile apps.
+
+<p>
+  <img src="./assets/icons/label-web.svg" height="62" align="middle" alt="Web:" />
+  <img src="./assets/icons/typescript.svg" height="62" align="middle" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/react.svg" height="62" align="middle" alt="React" title="React" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/nextjs-dark.svg" /><img src="./assets/icons/nextjs.svg" height="62" align="middle" alt="Next.js" title="Next.js" /></picture>&nbsp;&nbsp;
+  <img src="./assets/icons/tailwindcss.svg" height="62" align="middle" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
 </p>
 
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ozgegoksuu/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ozge LinkedIn" height="30" width="40" />
-</a>
+<p>
+  <img src="./assets/icons/label-mobile.svg" height="62" align="middle" alt="Mobile:" />
+  <img src="./assets/icons/flutter.svg" height="62" align="middle" alt="Flutter" title="Flutter" />&nbsp;&nbsp;
+  <img src="./assets/icons/dart.svg" height="62" align="middle" alt="Dart" title="Dart" />&nbsp;&nbsp;
+  <img src="./assets/icons/riverpod.svg" height="62" align="middle" alt="Riverpod" title="Riverpod" />&nbsp;&nbsp;
 </p>
 
----
-
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
-
-
+<p>
+  <img src="./assets/icons/label-backend.svg" height="62" align="middle" alt="Backend:" />
+  <img src="./assets/icons/nodejs.svg" height="62" align="middle" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/fastify-dark.svg" /><img src="./assets/icons/fastify.svg" height="62" align="middle" alt="Fastify" title="Fastify" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/express-dark.svg" /><img src="./assets/icons/express.svg" height="62" align="middle" alt="Express" title="Express" /></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/prisma-dark.svg" /><img src="./assets/icons/prisma.svg" height="62" align="middle" alt="Prisma" title="Prisma" /></picture>&nbsp;&nbsp;
+  <img src="./assets/icons/postgresql.svg" height="62" align="middle" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="./assets/icons/firebase.svg" height="62" align="middle" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
 </p>
+
+<a href="https://www.linkedin.com/in/ozgegoksuu/"><img src="./assets/linkedin.svg" height="42" alt="Say hi on LinkedIn" /></a>
